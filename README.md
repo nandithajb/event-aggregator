@@ -1,6 +1,6 @@
 Event Aggregator Application
 
-📌 Project Overview
+Project Overview
 
 The Event Aggregator is a Python-based application designed to manage and organize events efficiently.
 It allows users to view events, register for events, and receive notifications about updates.
@@ -8,7 +8,7 @@ It allows users to view events, register for events, and receive notifications a
 This project demonstrates practical implementation of Python programming concepts, modular project structure, and event management logic.
 
 
-🚀 Features
+Features
 
 * User event registration system
 * Event listing and event details view
@@ -26,8 +26,7 @@ This project demonstrates practical implementation of Python programming concept
 * Object-Oriented Programming
 * Modular project architecture
 
-
-📂 Project Structure
+Project Structure
 
 event_aggregator
 │
@@ -40,9 +39,7 @@ event_aggregator
 ├── buildozer.spec → Build configuration
 ├── README.md → Project documentation
 
----
-
-▶ How to Run the Project
+How to Run the Project
 
 1. Clone the repository
 
@@ -67,12 +64,11 @@ pip install -r requirements.txt
 ```
 python main.py
 ```
-
-🎯 Purpose of the Project
+Purpose of the Project
 
 This project was developed to practice Python application development, modular coding structure, and event management system design.
 
 ---
-👨‍💻 Author
+Author
 
 Nanditha J B
